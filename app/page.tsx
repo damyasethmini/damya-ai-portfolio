@@ -426,8 +426,13 @@ export default function Home() {
             <a className="button light" href="mailto:workforsethmini@gmail.com">
               workforsethmini@gmail.com <ArrowUpRightIcon />
             </a>
+
             <a className="button ghost" href="https://www.linkedin.com/in/damya-sethmini" target="_blank" rel="noreferrer">
               LinkedIn <LinkedinIcon />
+            </a>
+
+            <a className="button ghost" href="https://github.com/damyasethmini" target="_blank" rel="noreferrer">
+              GitHub <GithubIcon />
             </a>
           </div>
         </div>
