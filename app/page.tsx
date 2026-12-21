@@ -278,15 +278,39 @@ export default function Home() {
         <div className="hero-panel" aria-label="AI engineering focus areas">
           <div className="orb orb-one" />
           <div className="orb orb-two" />
-          <div className="panel-kicker">CURRENT FOCUS</div>
+          <div className="panel-kicker">CORE EXPERTISE</div>
+
           <div className="focus-list">
-            <div><span>01</span><strong>Agentic AI</strong><small>LangGraph · ADK · Tool workflows</small></div>
-            <div><span>02</span><strong>GenAI & RAG</strong><small>Retrieval · Embeddings · LLM systems</small></div>
-            <div><span>03</span><strong>Computer Vision</strong><small>YOLO Pose · OpenCV · Temporal reasoning</small></div>
-            <div><span>04</span><strong>Applied ML</strong><small>Recommendation · Prediction · Forecasting</small></div>
+            <div>
+              <span>01</span>
+              <strong>Generative AI & Agentic Systems</strong>
+              <small>LLM Applications · RAG · Multi-Agent Workflows</small>
+            </div>
+
+            <div>
+              <span>02</span>
+              <strong>Machine Learning</strong>
+              <small>Predictive Modelling · Recommendation · Forecasting</small>
+            </div>
+
+            <div>
+              <span>03</span>
+              <strong>Data Science & Analytics</strong>
+              <small>Data Analysis · Statistical Modelling · Feature Engineering</small>
+            </div>
+
+            <div>
+              <span>04</span>
+              <strong>Computer Vision</strong>
+              <small>Pose Estimation · Activity Recognition · Temporal Analysis</small>
+            </div>
           </div>
+
           <div className="panel-footer">
-            <span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>Docker</span>
+            <span>Python</span>
+            <span>PyTorch</span>
+            <span>TensorFlow</span>
+            <span>Docker</span>
           </div>
         </div>
       </section>
