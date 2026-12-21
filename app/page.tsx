@@ -190,12 +190,12 @@ export default function Home() {
         <div className="hero-copy">
           <div className="eyebrow"><span className="status-dot" /> AI/ML Engineer · Colombo, Sri Lanka</div>
           <h1>
-            Building <span>practical AI systems</span> from models to production.
+            Engineering <span>practical AI solutions</span> with Generative AI and Machine Learning.
           </h1>
           <p className="hero-lead">
-            I&apos;m Damya Sethmini, a Machine Learning & AI Engineer with 2+ years of hands-on experience across
-            Generative AI, Agentic AI, Computer Vision, recommendation systems, predictive modeling, and
-            production-oriented AI engineering.
+            I'm Damya Sethmini, an AI & Machine Learning Engineer with 2+ years of hands-on experience building
+            AI applications across Generative AI, agentic systems, computer vision, recommendation systems,
+            and predictive machine learning.
           </p>
           <div className="hero-actions">
             <a className="button primary" href="#work">
