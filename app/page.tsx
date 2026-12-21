@@ -308,6 +308,8 @@ export default function Home() {
 
           <div className="panel-footer">
             <span>Python</span>
+            <span>SQL</span>
+            <span>Pandas</span>
             <span>PyTorch</span>
             <span>TensorFlow</span>
             <span>Docker</span>
