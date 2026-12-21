@@ -234,45 +234,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section-shell section" id="work">
-        <div className="section-heading">
-          <div>
-            <p className="section-label">SELECTED WORK</p>
-            <h2>AI systems built around real problems.</h2>
-          </div>
-          <p>
-            A mix of professional, independent, and academic work spanning agentic AI, retrieval, computer vision,
-            deep learning, and predictive ML.
-          </p>
-        </div>
-
-        <div className="project-grid">
-          {projects.map((project) => (
-            <article className={`project-card ${project.accent}`} key={project.title}>
-              <div className="project-topline">
-                <span>{project.index}</span>
-                <span>{project.type}</span>
-              </div>
-              <div className="project-visual" aria-hidden="true">
-                <div className="visual-ring ring-a" />
-                <div className="visual-ring ring-b" />
-                <div className="visual-core">{project.index}</div>
-              </div>
-              <p className="project-subtitle">{project.subtitle}</p>
-              <h3>{project.title}</h3>
-              <p className="project-description">{project.description}</p>
-              <ul className="highlight-list">
-                {project.highlights.map((item) => <li key={item}>{item}</li>)}
-              </ul>
-              <div className="tag-row">
-                {project.tech.map((tag) => <span key={tag}>{tag}</span>)}
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="section-shell section" id="experience">
+            <section className="section-shell section" id="experience">
         <div className="section-heading compact">
           <div>
             <p className="section-label">EXPERIENCE</p>
@@ -315,6 +277,44 @@ export default function Home() {
               </ul>
             </div>
           </article>
+        </div>
+      </section>
+
+      <section className="section-shell section" id="work">
+        <div className="section-heading">
+          <div>
+            <p className="section-label">SELECTED WORK</p>
+            <h2>AI systems built around real problems.</h2>
+          </div>
+          <p>
+            A mix of professional, independent, and academic work spanning agentic AI, retrieval, computer vision,
+            deep learning, and predictive ML.
+          </p>
+        </div>
+
+        <div className="project-grid">
+          {projects.map((project) => (
+            <article className={`project-card ${project.accent}`} key={project.title}>
+              <div className="project-topline">
+                <span>{project.index}</span>
+                <span>{project.type}</span>
+              </div>
+              <div className="project-visual" aria-hidden="true">
+                <div className="visual-ring ring-a" />
+                <div className="visual-ring ring-b" />
+                <div className="visual-core">{project.index}</div>
+              </div>
+              <p className="project-subtitle">{project.subtitle}</p>
+              <h3>{project.title}</h3>
+              <p className="project-description">{project.description}</p>
+              <ul className="highlight-list">
+                {project.highlights.map((item) => <li key={item}>{item}</li>)}
+              </ul>
+              <div className="tag-row">
+                {project.tech.map((tag) => <span key={tag}>{tag}</span>)}
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 
