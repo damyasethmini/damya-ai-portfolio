@@ -309,7 +309,7 @@ export default function Home() {
               <p className="company">iLabs Pvt Ltd</p>
               <h3>Associate Machine Learning Engineer</h3>
               <ul>
-                <li>Engineered a real-time conversational AI assistant using Google ADK, Gemini, multi-agent orchestration, RAG, Vertex AI embeddings, Milvus, Trino, CMS, and REST APIs.</li>
+                <li>Engineered Cloudie, a multi-agent rental assistant using Google ADK and Gemini 2.5 Flash, supporting product discovery, product details, document search, city availability, and order-management workflows. Integrated Vertex AI embeddings, Milvus, Trino, safety guardrails, contact-data masking, and Dockerised FastAPI/SSE endpoints.</li>
                 <li>Co-developed a LangGraph analytics agent with structured parameter extraction, validation, clarification handling, campaign resolution, and grounded insight generation.</li>
                 <li>Built AI commerce workflows with ChatGPT Apps SDK and MCP, including product tools, quiz flows, subscription selection, and checkout redirection.</li>
                 <li>Fine-tuned Llama-3.3-70B-Instruct on synthetic instruction-response data for structured rule-engine JSON generation.</li>
