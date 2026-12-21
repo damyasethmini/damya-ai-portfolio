@@ -234,18 +234,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="stats section-shell" aria-label="Career highlights">
-
-        <div><strong>2+</strong><span>Years of AI/ML experience</span></div>
-
-        <div><strong>7%</strong><span>Abandoned-cart conversion uplift</span></div>
-
-        <div><strong>6.75%</strong><span>Cart abandonment reduction</span></div>
-
-        <div><strong>14%</strong><span>Average session-duration increase</span></div>
-
-      </section>
-
       <section className="section-shell section" id="work">
         <div className="section-heading">
           <div>
