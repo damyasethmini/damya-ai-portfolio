@@ -284,25 +284,33 @@ export default function Home() {
             <div>
               <span>01</span>
               <strong>Generative AI & Agentic Systems</strong>
-              <small>LLM Applications · RAG · Multi-Agent Workflows</small>
+              <small>
+                LLM Applications · Retrieval-Augmented Generation · Multi-Agent Systems
+              </small>
             </div>
 
             <div>
               <span>02</span>
               <strong>Machine Learning</strong>
-              <small>Predictive Modelling · Recommendation · Forecasting</small>
+              <small>
+                Predictive Modelling · Recommendation Systems · Time-Series Forecasting
+              </small>
             </div>
 
             <div>
               <span>03</span>
               <strong>Data Science & Analytics</strong>
-              <small>Data Analysis · Statistical Modelling · Feature Engineering</small>
+              <small>
+                Data Analysis · Statistical Modelling · Feature Engineering
+              </small>
             </div>
 
             <div>
               <span>04</span>
               <strong>Computer Vision</strong>
-              <small>Pose Estimation · Activity Recognition · Temporal Analysis</small>
+              <small>
+                Pose Estimation · Activity Recognition · Temporal Analysis
+              </small>
             </div>
           </div>
 
@@ -310,6 +318,8 @@ export default function Home() {
             <span>Python</span>
             <span>SQL</span>
             <span>Pandas</span>
+            <span>NumPy</span>
+            <span>Scikit-learn</span>
             <span>PyTorch</span>
             <span>TensorFlow</span>
             <span>Docker</span>
