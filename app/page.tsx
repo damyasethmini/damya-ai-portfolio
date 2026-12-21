@@ -399,12 +399,18 @@ export default function Home() {
 
       <section className="section-shell education-section">
         <p className="section-label">EDUCATION</p>
+
         <div className="education-card">
           <div>
             <p>Sri Lanka Institute of Information Technology (SLIIT)</p>
+
             <h2>BSc (Hons) in Information Technology</h2>
-            <span>Specialization in Data Science</span>
+
+            <span>Specialisation in Data Science</span>
+
+            <span>CGPA: 3.2/4.0 · Second Class Lower Division</span>
           </div>
+
           <strong>2021 — 2025</strong>
         </div>
       </section>
