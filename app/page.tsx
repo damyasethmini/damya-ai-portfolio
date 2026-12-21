@@ -280,9 +280,9 @@ export default function Home() {
               <p className="company">iLabs Pvt Ltd</p>
               <h3>Machine Learning Intern</h3>
               <ul>
-                <li>Built personalized discount optimization using Random Forest Regression and XGBoost Classification, increasing abandoned-to-conversion orders by 7% and reducing cart abandonment by 6.75%.</li>
-                <li>Developed a sequential next-item recommendation model using Self-Attention and GRUs, increasing average session duration by 14%.</li>
-                <li>Developed a multi-factor pricing engine using demand signals and competitor benchmarks, contributing to a 12% increase in profit margins.</li>
+                <li>Built personalized discount optimization using Random Forest Regression and XGBoost Classification. The Data Analysis team reported a 7% increase in abandoned-cart conversions and a 6.75% reduction in cart abandonment compared with the previous discount method.</li>
+                <li>Developed a sequential next-item recommendation model using Self-Attention and GRUs, contributing to a reported 14% increase in average session duration.</li>
+                <li>Developed a multi-factor pricing engine using demand signals and competitor benchmarks, contributing to a reported 12% increase in profit margins.</li>
                 <li>Built demand forecasting with TimeGPT and automated conversion-rate analysis workflows for item- and city-level pricing evaluation.</li>
               </ul>
             </div>
